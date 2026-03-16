@@ -1,5 +1,8 @@
 # Incident Web
 
+- Backend API → https://github.com/CruzNestor/incident-api.git
+- Infrastructure → https://github.com/CruzNestor/incident-infra.git
+
 Frontend del sistema de gestión de incidencias.
 
 ## Tecnologías
@@ -34,7 +37,7 @@ src
 El frontend se organiza utilizando una arquitectura orientada a módulos (feature-based).
 Cada funcionalidad del sistema se agrupa dentro de su propio módulo.
 
-cada feature contiene todo lo necesario para su funcionalidad:
+Cada feature contiene todo lo necesario para su funcionalidad:
 - **Models:** tipos y modelos de datos
 - **Repositories:** comunicación con la Api
 - **Components:** tomponentes reutilizables de la feature
